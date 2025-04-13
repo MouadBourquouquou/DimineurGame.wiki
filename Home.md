@@ -47,7 +47,7 @@ Jeu Démineur développé avec **Python** et **Pygame**. Il gère la génératio
 - [📘 Documentation Pygame](https://www.pygame.org/docs/)
 - [📂 Organisation d'un projet Pygame](https://realpython.com/pygame-a-primer/)
 - [🔁 Guide GitHub Flow](https://guides.github.com/introduction/flow/)
-- [🎮 Tutoriels sur le Démineur](https://dev.to/t/demineur)
+- [🎮 Tutoriels sur le Démineur](https://youtu.be/urOuEEuLvE8?si=tfzElT6-8LEhma7h)
  
 **nous allons ajouter d'autres resources en focntions de l'avancement de la creation du projet**
 ---
